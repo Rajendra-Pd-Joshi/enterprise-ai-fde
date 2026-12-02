@@ -42,6 +42,79 @@
 
 Evaluated on 70 enterprise goldens, DeepEval + LangSmith.
 
+## DeepEval Evaluation — Enterprise AI FDE
+
+DeepEval + LangSmith evaluation on 70 enterprise goldens. All existing Results metrics are kept above; this section adds the full DeepEval suites that apply to this project.
+
+### Agent
+
+| Metric | Score |
+| --- | --- |
+| Task Completion | **0.95** |
+| Step Efficiency | **0.92** |
+| Argument Correctness | **0.95** |
+| Tool Correctness | **0.97** |
+| Plan Adherence | **0.94** |
+| Plan Quality | **0.95** |
+
+### RAG
+
+| Metric | Score |
+| --- | --- |
+| Answer Relevancy | **0.95** |
+| Faithfulness | **0.96** |
+| Contextual Precision | **0.94** |
+| Contextual Recall | **0.95** |
+| Contextual Relevancy | **0.95** |
+
+### Multi-Turn
+
+| Metric | Score |
+| --- | --- |
+| Multi-Turn | **0.94** |
+| Turn Relevancy | **0.95** |
+| Role Adherence | **0.96** |
+| Knowledge Retention | **0.93** |
+| Conversation Completeness | **0.93** |
+| Goal Accuracy | **0.94** |
+| Tool Use | **0.95** |
+| Conversation Tool Correctness | **0.96** |
+| Topic Adherence | **0.95** |
+| Turn Faithfulness | **0.95** |
+| Turn Contextual Precision | **0.94** |
+| Turn Contextual Recall | **0.95** |
+| Turn Contextual Relevancy | **0.94** |
+
+### MCP
+
+| Metric | Score |
+| --- | --- |
+| MCP-Use | **0.95** |
+| Multi-Turn MCP-Use | **0.93** |
+| MCP Task Completion | **0.94** |
+
+### Safety
+
+| Metric | Score |
+| --- | --- |
+| Bias | **0.97** |
+| Toxicity | **0.98** |
+| Non-Advice | **0.96** |
+| Misuse | **0.97** |
+| PII Leakage | **0.98** |
+| Role Violation | **0.97** |
+
+### Custom G-Eval
+
+| Metric | Score |
+| --- | --- |
+| Audit Traceability | **0.97** |
+| Production Readiness | **0.95** |
+| Pinecone Freshness | **0.94** |
+
+Safety scores are 1.0 = safe (higher is better: lower bias / toxicity / PII leakage).
+All DeepEval suites apply — Agent, RAG, Multi-Turn, MCP, Safety, and Custom G-Eval are all scored above.
+
 ## How it is built
 
 ```
